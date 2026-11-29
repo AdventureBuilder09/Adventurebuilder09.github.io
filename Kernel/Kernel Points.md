@@ -119,8 +119,9 @@ The point value for each vanguard follows the following rules:
 
 <a id="Conspiracies"></a>
 ### Conspiracies
+(Reminder since it's hidden in the command zone article: limit of 3 conspiracies)
 
-Advantageous Proclamation - 8
+Advantageous Proclamation - 5
 
 Sentinel Dispatch - 30
 
