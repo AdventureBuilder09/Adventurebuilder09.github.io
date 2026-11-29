@@ -47,11 +47,10 @@ The primary deckbuilding rule is Points. The base deck size (without Advantageou
 I must give a big thanks to the [Home of the UnCommander Variant - EDH Silver](https://edhsilver.com/). They are a great resource for weird, wacky, and wonderful un-heard (of) cards, and I did take a little (not a lot) of inspiration for rules when making this format
 
 ## Idioms used
-<a id="Decklist"></a>
-### Decklist
+### Decklist <a id="Decklist"></a>
 Your decklist includes every card in your maindeck (which you shuffle as you start the game), command zone, and sideboard.
 
-## Speed goals
+# Speed goals
 
 Combo decks make attempts T2-3, Aggro threatens game shortly afterwards. 
 <a id="Point Values"></a>
@@ -303,7 +302,7 @@ Tainted Strike - 5
 ---
 You can also make your deck better by fulfilling certain restrictions. Yes, this is a very original idea that I came up independently of the companion mechanic.
 
-### Singleton (30 pts)
+## Singleton (30 pts)
 You earn the singleton reward by spending no points on duplicate cards. (You can still play 6 [Seven Dwarves](https://scryfall.com/card/eld/141/seven-dwarves) if you want)
 
 ## Color Locked (15 pts)
@@ -334,7 +333,13 @@ Every artifact in your [decklist](#Decklist) is a [Book](https://scryfall.com/se
 ### Bookworm (15 pts)
 Every artifact in your [decklist](#Decklist) is a [Book](https://scryfall.com/search?q=t%3Abook), and you are running at least 20% artifacts.
 
+## "Pauper" (15 pts)
+No card in your decklist has an inherent point value
 
+## Type Locked (30 pts)
+Every card in your library besides lands share a single type
+### Commander Type Locked (15 pts)
+Every card in your decklist besides conspiracies shares a single type
 <a id="Banlist"></a>
 # Banlist
 ---
