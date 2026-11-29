@@ -50,6 +50,8 @@ I must give a big thanks to the [Home of the UnCommander Variant - EDH Silver](h
 ### Decklist <a id="Decklist"></a>
 Your decklist includes every card in your maindeck (which you shuffle as you start the game), command zone, and sideboard.
 
+## Library
+Cards that start the game in your library or your hand or the battlefield
 # Speed goals
 
 Combo decks make attempts T2-3, Aggro threatens game shortly afterwards. 
@@ -117,8 +119,9 @@ The point value for each vanguard follows the following rules:
 
 <a id="Conspiracies"></a>
 ### Conspiracies
+(Multiple conspiracies still cost more)
 
-Advantageous Proclamation - 10
+Advantageous Proclamation - 8
 
 Sentinel Dispatch - 30
 
