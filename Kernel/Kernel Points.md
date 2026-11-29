@@ -198,7 +198,7 @@ Simian Spirit Guide - 2
 
 Elvish Spirit Guide - 2
 
-
+Fastbond - 8
 <a id="Lands"></a>
 ### Lands
 
