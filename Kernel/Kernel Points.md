@@ -119,7 +119,6 @@ The point value for each vanguard follows the following rules:
 
 <a id="Conspiracies"></a>
 ### Conspiracies
-(Multiple conspiracies still cost more)
 
 Advantageous Proclamation - 8
 
@@ -409,9 +408,12 @@ In addition, you may only have 1 other deck to swap into.
 # Tabled (Considering) Changes
 Cheaper fast mana
 Value on Gamble
+Value on Nadu, Winged Wisdom
+Cheaper Advantageous Proclamation
 <a id="Changelog"></a>
 # Changelog
 ---
+- 
 - Added value for timetwister, changed thoracle to 10
 - Updated Decorated Knight ruling, did some formatting changes
 - Added a ruling and value (5) for Decorated Knight
