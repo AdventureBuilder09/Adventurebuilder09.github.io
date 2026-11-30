@@ -259,7 +259,7 @@ Park Map - 1
 
 Thassa's Oracle - 10
 
-Time Walk - 5
+Time Walk - *8*
 
 Oracle of the Alpha - 0
 
@@ -414,7 +414,7 @@ Cheaper Advantageous Proclamation
 <a id="Changelog"></a>
 # Changelog
 ---
-- 
+- Increased value for Time Walk to 8 (from 5)
 - Added value for timetwister, changed thoracle to 10
 - Updated Decorated Knight ruling, did some formatting changes
 - Added a ruling and value (5) for Decorated Knight
