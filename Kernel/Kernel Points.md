@@ -147,6 +147,8 @@ Double Stroke - 60
 
 Echoing Boon - 60
 
+Weight Advantage - 60
+
 Other Conspiracies - 20
 
 
@@ -223,9 +225,9 @@ Urza's Saga - 5
 
 Gitaxian Probe - 3
 
-Force of Will - 2
+Force of Will - 4
 
-Force of Negation - 2
+Force of Negation - 4
 
 
 <a id="Tutors"></a>
@@ -253,7 +255,7 @@ Ad Nauseam - 40
 
 Park Map - 1
 
-
+Crop Rotation - 3
 <a id="General Power"></a>
 ## General Power / Combo Pieces
 
@@ -414,6 +416,8 @@ Cheaper Advantageous Proclamation
 <a id="Changelog"></a>
 # Changelog
 ---
+- Added value for Crop Rotation
+- Increased value for Force of Will + Negation
 - Increased value for Time Walk to 8 (from 5)
 - Added value for timetwister, changed thoracle to 10
 - Updated Decorated Knight ruling, did some formatting changes
