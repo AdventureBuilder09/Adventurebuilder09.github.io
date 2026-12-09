@@ -74,7 +74,7 @@ Playing more than the singleton value of a card (1 for most cards, 9 for nazgul,
 
 So to run 4 of a card, that would cost (0+1+2+3)=6pts, but to run 5 that would cost 10 pts, 15pts for 6, ect.
 
-[This](https://www.desmos.com/calculator/lby1zfpiui) is a calculator that gives the optimization for how many copies of a card to run (https://www.desmos.com/calculator/lby1zfpiui)
+[this](https://www.desmos.com/calculator/qnpnsm5z2u) is a calculator that gives the optimization for how many copies of a card to run (https://www.desmos.com/calculator/qnpnsm5z2u)
 
 <a id="Command Zone"></a>
 ## Command Zone
