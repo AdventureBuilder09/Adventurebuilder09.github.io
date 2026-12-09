@@ -1,7 +1,7 @@
 # Desmos Archive
 I make cool and weird things in Desmos graphing (and 3d/geometry) calculators. This is a compilation of most of them.
 
-[KP card quantity optimization](https://www.desmos.com/calculator/lby1zfpiui)
+[KP card quantity optimization](https://www.desmos.com/calculator/qnpnsm5z2u)
 
 [Vector Field](https://www.desmos.com/geometry/hqzusr8wkb)
 
