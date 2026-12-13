@@ -411,6 +411,9 @@ In addition, you may only have 1 other deck to swap into.
 ## Un-Block
 The un-sets are all a single block.
 
+## Urza's Coupon
+Although the card says "Errata", you paying for the drink is a reminder, not an errata, since that change was made during playtesting and not after the card was spoiled.
+
 # Tabled (Considering) Changes
 Cheaper fast mana
 Value on Gamble
