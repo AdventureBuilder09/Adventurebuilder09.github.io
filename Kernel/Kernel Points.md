@@ -408,6 +408,9 @@ You still pay any costs for the drink, even if you have R&D's Secret Lair
 The library you exchange must be another legal KP deck. You do not gain any conspiracies, commanders, vanguards, sideboard cards, or any other cards from that deck that do not start the game in the library.
 In addition, you may only have 1 other deck to swap into.
 
+## Un-Block
+The un-sets are all a single block.
+
 # Tabled (Considering) Changes
 Cheaper fast mana
 Value on Gamble
